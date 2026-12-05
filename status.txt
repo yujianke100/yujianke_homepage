@@ -1,0 +1,13 @@
+run_id=47472226531
+event=workflow_run
+sha=0c09a04a07a3fa693b7dce21c168789aa6a31e1c
+target=live
+job_status=success
+time=2026-12-05 03:19:11 UTC
+TARGET=live
+--- 步骤结果 ---
+target_resolve=success
+build=success
+pagefind=success
+pack=success
+deploy=success
