@@ -19,7 +19,7 @@ publication:
   year: 2026
 peer_reviewed: true
 open_access: false
-cited_by: 0
+cited_by: 1
 featured: false
 awards:
   - name: "CCF-B"
