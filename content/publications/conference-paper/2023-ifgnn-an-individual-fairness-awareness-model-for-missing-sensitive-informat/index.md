@@ -3,7 +3,7 @@
 title: "IFGNN: An Individual Fairness Awareness Model for Missing Sensitive Information Graphs"
 authors:
   - "Kejia Xu"
-  - "zeming fei"
+  - "Zeming Fei"
   - "me"
   - "Yu Kong"
   - "Xiaoyang Wang"
