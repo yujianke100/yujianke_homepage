@@ -17,7 +17,7 @@ publication:
   year: 2023
 peer_reviewed: true
 open_access: true
-cited_by: 6
+cited_by: 7
 featured: false
 awards:
   - name: "CCF-B"

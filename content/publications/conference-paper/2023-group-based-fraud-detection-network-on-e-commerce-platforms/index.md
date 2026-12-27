@@ -19,7 +19,7 @@ publication:
   year: 2023
 peer_reviewed: true
 open_access: true
-cited_by: 83
+cited_by: 85
 featured: true
 awards:
   - name: "CCF-A"
