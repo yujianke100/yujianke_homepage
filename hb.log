@@ -1,0 +1,10 @@
+run=53235208370 event=workflow_run sha=a83d1b6b0f76db6a338b533706492ba26ca771f3
+secret_present=yes
+time=2027-01-02 02:22:12 UTC
+--- ssh test ---
+SSH_OK
+homepage
+/home/homepage
+ls: cannot access '/home/homepage/deploy_preview.sh': No such file or directory
+ssh_exit=2
+scp_exit=0
